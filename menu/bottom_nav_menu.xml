@@ -1,0 +1,14 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/mainActivity"
+        android:icon="@drawable/ic_karry"
+        android:title="Kauppalista" />
+    <item
+        android:id="@+id/toDoList"
+        android:icon="@drawable/ic_todolist"
+        android:title="Tehtävälista" />
+    <item
+        android:id="@+id/apiTiedot"
+        android:icon="@drawable/ic_pilvi"
+        android:title="Sää" />
+</menu>
